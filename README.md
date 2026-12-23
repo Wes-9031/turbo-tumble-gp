@@ -1,7 +1,8 @@
 # Turbo Tumble GP
 
 An original browser kart racer: 8 karts, 3 laps, rockets, bananas, shields,
-turbos, drift-charged boosts — and one very muddy shortcut across the hairpin.
+turbos, drift-charged boosts, synthesized engine sound and effects — and
+one very muddy shortcut across the hairpin.
 
 ## Play
 
@@ -11,6 +12,7 @@ Open `game/index.html` in a desktop browser. No build step, no network.
 - **Drift:** hold SHIFT in corners to charge a boost, release to fire it
 - **Item:** SPACE or click the item slot
 - **Restart:** R
+- **Sound:** synthesized engine + effects, M to mute
 
 Drive through `?` boxes to pick up items. Items are dealt by race position,
 so leaders get bananas and shields while trailing racers get rockets and
