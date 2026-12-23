@@ -1,0 +1,35 @@
+# Turbo Tumble GP
+
+An original browser kart racer: 8 karts, 3 laps, rockets, bananas, shields,
+turbos, drift-charged boosts — and one very muddy shortcut across the hairpin.
+
+## Play
+
+Open `game/index.html` in a desktop browser. No build step, no network.
+
+- **Drive:** WASD or arrow keys (or hold the mouse and move to steer)
+- **Drift:** hold SHIFT in corners to charge a boost, release to fire it
+- **Item:** SPACE or click the item slot
+- **Restart:** R
+
+Drive through `?` boxes to pick up items. Items are dealt by race position,
+so leaders get bananas and shields while trailing racers get rockets and
+turbos. A hit spins you exactly once; a shield blocks one hit. The shortcut
+is shorter but narrow, muddy and booby-trapped — its boost pads reward a
+clean line.
+
+## Build
+
+Requires Node.js 22.18+.
+
+```sh
+node main.ts
+```
+
+This regenerates `game/`, `screenshots/` and `dossier.json` from `src/` and
+`assets/`. The whole game is one self-contained HTML file with all art drawn
+in code on a canvas.
+
+## License
+
+MIT — see `LICENSE`.
