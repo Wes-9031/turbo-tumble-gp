@@ -1,8 +1,10 @@
 # Turbo Tumble GP
 
-An original browser kart racer: 8 karts, 3 laps, rockets, bananas, shields,
-turbos, drift-charged boosts, synthesized engine sound and effects — and
-one very muddy shortcut across the hairpin.
+An original browser kart racer championship: 8 karts, 3 laps, two circuits
+(Green Valley by day, Sunset Coast at golden hour), a points championship
+across both tracks, kart colour select, rockets, bananas, shields, turbos,
+drift-charged boosts, synthesized engine sound and effects — and a rude
+shortcut on each circuit.
 
 ## Play
 
@@ -11,6 +13,7 @@ Open `game/index.html` in a desktop browser. No build step, no network.
 - **Drive:** WASD or arrow keys (or hold the mouse and move to steer)
 - **Drift:** hold SHIFT in corners to charge a boost, release to fire it
 - **Item:** SPACE or click the item slot
+- **Menu:** 1/2 choose circuit, C championship mode, ◀ ▶ kart colour
 - **Restart:** R
 - **Sound:** synthesized engine + effects, M to mute
 
